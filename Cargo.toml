@@ -1,7 +1,16 @@
 [package]
-name = "x_economy_api"
+name = "x-economy-api"
 version = "0.1.0"
 edition = "2021"
 
 [lib]
 crate-type = ["cdylib"]
+
+[dependencies]
+velors-plugin-sdk = { path = "../../sdk/rust" }
+serde_json = "1"
+
+[profile.release]
+panic = "unwind"
+
+[workspace]
