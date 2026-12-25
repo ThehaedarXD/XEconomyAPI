@@ -1,16 +1,16 @@
 <p align="center">
-  <img src="assets/logo.png" alt="XEconomyAPI — Economy plugin for VeloRS" width="640"/>
+  <img src="https://raw.githubusercontent.com/EXBYPIXEL/VeloRS/main/assets/logo.png" alt="VeloRS" width="640"/>
 </p>
 
 <h1 align="center">XEconomyAPI</h1>
 
 <p align="center">
   <b>Economy system plugin for <a href="https://github.com/EXBYPIXEL/VeloRS">VeloRS</a> — part of the haedarXD plugin suite.</b><br/>
-  Per-player balances, transaction history, top leaderboard, secure transfers and a service API for other plugins. Written for VeloRS (Minecraft Bedrock server software in Rust).
+  Per-player balances, transaction history, top leaderboard, secure transfers and a service API for other plugins.
 </p>
 
 <p align="center">
-  ⬇️ <a href="https://github.com/ThehaedarXD/XEconomyAPI/releases/latest">Download the latest release</a> · 🧩 <a href="https://github.com/EXBYPIXEL/VeloRS">VeloRS core</a> · 💬 <a href="https://github.com/ThehaedarXD/XEconomyAPI/issues">Issues</a>
+  ⬇️ <a href="https://github.com/ThehaedarXD/XEconomyAPI/releases/latest">Download latest release</a> · 🧩 <a href="https://github.com/EXBYPIXEL/VeloRS">VeloRS core</a> · 💬 <a href="https://github.com/ThehaedarXD/XEconomyAPI/issues">Issues</a>
 </p>
 
 <p align="center">
@@ -31,6 +31,12 @@
 
 <br/>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/EXBYPIXEL/VeloRS/main/assets/3.png" width="720" alt="VeloRS Minecraft Bedrock server"/>
+</p>
+
+<br/>
+
 ## Table of Contents
 
 - [Overview](#overview)
@@ -44,7 +50,6 @@
 - [Configuration](#configuration)
 - [Ecosystem](#ecosystem)
 - [Support](#support)
-- [License](#license)
 
 ## Overview
 
@@ -175,7 +180,3 @@ Support
 · 🐛 Issues: https://github.com/ThehaedarXD/XEconomyAPI/issues
 · 💬 Discussions: https://github.com/ThehaedarXD/XEconomyAPI/discussions
 · 🧩 VeloRS core: https://github.com/EXBYPIXEL/VeloRS
-
-License
-
-XEconomyAPI is licensed under the MIT License. See LICENSE for details
